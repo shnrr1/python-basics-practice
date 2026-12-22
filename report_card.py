@@ -1,12 +1,12 @@
 name = 'Alice'
-print(name, type(name))
+print("Name:", name, type(name))
 
 is_student = True
-print(is_student, type(is_student))
+print("Is student:", is_student, type(is_student))
 
 age = 20
-print(age, type(age))
+print("Age:", age, type(age))
 
 score = 80.5
 print(isinstance(score, float))
-print(score, type(score))
+print("Score:", score, type(score))
