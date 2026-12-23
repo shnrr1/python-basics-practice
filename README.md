@@ -4,4 +4,4 @@
 - `profile_validation.py` — (Learned string manipulation)
 - `bill_splitter.py` — (Learned mathematical operations)
 - `ticket_booking.py` — (Learned boolean and conditionals)
-- `travel_weather_planning.py` — (Applied boolean and conditionals)
+- `weather_travel_planning.py` — (Applied boolean and conditionals)
