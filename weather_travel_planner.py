@@ -18,19 +18,19 @@ has_app = input("").strip().lower()
 app_true = has_app == "yes"
 
 if not distance_mi:
-    print("False")
+    print("Travel: False")
 elif distance_mi <= 1:
     if rain_true == False:
-        print("True")
+        print("Travel: True")
     else:
-        print("False")
+        print("Travel: False")
 elif distance_mi > 1 and distance_mi <= 6:
     if bike_true == True and rain_true == False:
-        print("True")
+        print("Travel: True")
     else:
-        print("False")
+        print("Travel: False")
 elif distance_mi > 6:
     if car_true == True or app_true == True:
-        print("True")
+        print("Travel: True")
     else:
-        print("False")
+        print("Travel: False")
